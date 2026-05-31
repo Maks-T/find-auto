@@ -1,0 +1,21 @@
+{
+    "base_url": "https://cars.av.by/filter?brands[0][brand]=989&models[0][brand]=989&models[0][model]=2616&models[1][brand]=989&models[1][model]=2177&models[2][brand]=989&models[2][model]=2617&models[3][brand]=989&models[3][model]=2283&year[min]=2022&year[max]=2024&price_usd[max]=20000&engine_type[0]=5&engine_type[1]=6",
+    "filters": {
+        "max_mileage": 180000,
+        "max_price": 20000,
+        "min_year": 2022,
+        "engine": "дизель"
+    },
+    "model_preferences": {
+        "3008": 100,
+        "5008": 90,
+        "4008": 80,
+        "2008": 60
+    },
+    "scoring_weights": {
+        "price_weight": 0.4,
+        "mileage_weight": 0.3,
+        "model_weight": 0.2,
+        "year_weight": 0.1
+    }
+}
